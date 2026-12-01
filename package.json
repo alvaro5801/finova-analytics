@@ -23,7 +23,7 @@
   "dependencies": {
     "@libsql/client": "^0.18.0",
     "@prisma/adapter-libsql": "^7.10.1",
-    "@prisma/client": "^6.19.3",
+    "@prisma/client": "^7.10.1",
     "@reduxjs/toolkit": "^2.14.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.42.2",
